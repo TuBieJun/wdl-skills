@@ -16,6 +16,11 @@ Trigger this skill when the user's request includes intent such as:
 - "help me write WDL"
 - "write a workflow in WDL"
 
+## References
+
+- OpenWDL Cookbook (practical WDL examples and patterns): https://github.com/openwdl/cookbook/tree/main
+- Official OpenWDL specification repository: https://github.com/openwdl/wdl
+
 ## Workflow
 
 1. First, stop and ask the user which WDL standard version they want to use.
@@ -36,6 +41,7 @@ Trigger this skill when the user's request includes intent such as:
    - If the target version directory already exists under the skill's wdl_spec folder and contains a SPEC.md file, reuse it instead of downloading again.
 
 3. Draft or revise the WDL workflow based on the chosen version and the cached spec.
+   - Consult the OpenWDL Cookbook for practical examples and patterns when helpful.
    - Prefer syntax and features that match the selected standard.
    - Follow these style rules:
      - Write all comments in English.
